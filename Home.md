@@ -18,3 +18,5 @@ The code is based on the following specs:
 * https://trustedcomputinggroup.org/wp-content/uploads/TCG-Storage-Opal-SSC-v2p02-r1p0_pub24jan2022.pdf
 * https://trustedcomputinggroup.org/wp-content/uploads/TCG_Storage_Opal_SSC_Certification_Test_Cases_v2_00_r1.00.pdf
 * https://trustedcomputinggroup.org/wp-content/uploads/TCG_Storage_Opal_SSC_Application_Note_1-00_1-00-Final.pdf
+* https://trustedcomputinggroup.org/wp-content/uploads/TCG-Storage-Key-Per-IO-SSC-Version1.00-Revision-1.41_pub.pdf
+* https://trustedcomputinggroup.org/wp-content/uploads/Storage-Application-Note-Encrypting-Drives-Compliant-with-Key-Per-IO-SSC-Version-1.00-Revision-1.11_pub.pdf
